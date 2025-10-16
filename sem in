@@ -1,0 +1,22 @@
+return (
+  <form onSubmit={handleSubmit}>
+    <h2>Add Post</h2>
+
+    <input
+      type="text"
+      placeholder="Enter Title"
+      value={title}
+      onChange={(e) => setTitle(e.target.value)}
+    />
+    <br />
+
+    <textarea
+      placeholder="Enter Body"
+      value={body}
+      onChange={(e) => setBody(e.target.value)}
+    />
+    <br />
+
+    <button type="submit">Submit</button>
+  </form>
+);
